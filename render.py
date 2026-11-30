@@ -73,8 +73,8 @@ stories = [
     ('UKRAINE', 'Russian strikes hit energy grid as winter nears; three killed', 'Moscow says it downed 1,017 drones in a single night; US-mediated talks continue'),
     ('GAZA', 'Israeli strike on marked MSF clinic kills two aid workers', 'UN outraged; Israel approves pilot international stabilization force'),
     ('TAIWAN', 'DPP doubles its city strongholds in local elections', 'Taipei flips to KMT; Beijing: reunification “cannot be stopped”'),
-    ('DR CONGO', 'Ebola deaths pass 6,000 — worst outbreak on record', '6,025 deaths, 12,254 infections across the region'),
-    ('ALASKA / THE HAGUE', 'M7.4 quake triggers tsunami advisory; Duterte ICC trial opens', 'Advisory downgraded within hours; trial begins Monday in The Hague'),
+    ('DR CONGO', 'Ebola deaths pass 6,000', 'Country’s deadliest Ebola outbreak — 6,025 deaths, 12,254 infections'),
+    ('BRIEFS', 'Alaska quake triggers tsunami advisory; Duterte trial opens Monday', 'M7.4 quake advisory downgraded within hours; ICC case in The Hague'),
 ]
 
 rule(19,2)
@@ -94,7 +94,7 @@ y = tag('SPAIN',y+20,True)+9
 f, lines = fit("FAR RIGHT AND PP WIN SPANISH SNAP ELECTION — SÁNCHEZ'S EIGHT-YEAR RULE ENDS",bold,44,3,133)
 for line in lines:
     y = text(line,f,L,y)+5
-deck = 'First right-wing government since the Franco era; Vox enters coalition'
+deck = 'Vox enters Spain’s national coalition government for the first time'
 f,_ = fit(deck,sans,24,1,28)
 y = text(deck,f,L,y+7,DECK)+8
 rule(y,3)
